@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="RTM TV1" group-title="馬來西亞",RTM TV1
+https://rtmlive01.secureswiftcontent.com/rtmchannel/tv1/playlist.m3u8
+#EXTINF:-1 tvg-name="TV3" group-title="馬來西亞",TV3
+https://raw.githubusercontent.com/iptv-org/iptv/master/channels/my/tv3.m3u8
+#EXTINF:-1 tvg-name="Channel 5" group-title="新加坡",Channel 5
+https://raw.githubusercontent.com/iptv-org/iptv/master/channels/sg/channel5.m3u8
+#EXTINF:-1 tvg-name="Channel 8" group-title="新加坡",Channel 8
+https://raw.githubusercontent.com/iptv-org/iptv/master/channels/sg/channel8.m3u8

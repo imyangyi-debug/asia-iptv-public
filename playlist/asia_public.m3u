@@ -1,0 +1,27 @@
+#EXTM3U
+
+# ===== 香港 Hong Kong =====
+#EXTINF:-1 tvg-name="RTHK31" group-title="香港",RTHK31
+https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
+#EXTINF:-1 tvg-name="RTHK32" group-title="香港",RTHK32
+https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/master.m3u8
+#EXTINF:-1 tvg-name="香港開電視" group-title="香港",香港開電視
+https://cdn.hkdvb.net/hls/81/index.m3u8
+
+# ===== 台湾 Taiwan =====
+#EXTINF:-1 tvg-name="公視" group-title="台湾",公視
+https://stream2.pts.org.tw/hls/PTS-MOBILE/playlist.m3u8
+#EXTINF:-1 tvg-name="公視新聞台" group-title="台湾",公視新聞台
+https://stream2.pts.org.tw/hls/PTS-News/playlist.m3u8
+#EXTINF:-1 tvg-name="華視" group-title="台湾",華視
+https://cdn4.wowza.com/5/TTNnM2FoMmpnb0RW/chs/live/playlist.m3u8
+
+# ===== 馬來西亞 Malaysia =====
+#EXTINF:-1 tvg-name="RTM TV1" group-title="馬來西亞",RTM TV1
+https://rtmlive01.secureswiftcontent.com/rtmchannel/tv1/playlist.m3u8
+#EXTINF:-1 tvg-name="TV3" group-title="馬來西亞",TV3
+https://raw.githubusercontent.com/iptv-org/iptv/master/channels/my/tv3.m3u8
+
+# ===== 新加坡 Singapore =====
+#EXTINF:-1 tvg-name="CNA" group-title="新加坡",Channel NewsAsia
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
